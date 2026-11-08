@@ -28,15 +28,15 @@ Output: [1,0]
 
 Explanation:
 
-Start at cell (0, 0), which contains 'R', so move right to (0, 1).
+ - Start at cell (0, 0), which contains 'R', so move right to (0, 1).
 
-At cell (0, 1), the character is 'D', so move down to (1, 1).
+ - At cell (0, 1), the character is 'D', so move down to (1, 1).
 
-At cell (1, 1), the character is 'L', so move left to (1, 0).
+ - At cell (1, 1), the character is 'L', so move left to (1, 0).
 
-At cell (1, 0), the character is 'U', which indicates moving to (0, 0). However, (0, 0) has already been visited, so this move is not made.
+ - At cell (1, 0), the character is 'U', which indicates moving to (0, 0). However, (0, 0) has already been visited, so this move is not made.
 
-Therefore, the process ends at the last visited cell (1, 0), so the answer is [1, 0].
+ - Therefore, the process ends at the last visited cell (1, 0), so the answer is [1, 0].
 
 
 Example 2:
@@ -47,13 +47,13 @@ Output: [0,2]
 
 Explanation:
 
-Start at cell (0, 0), which contains 'R', so move right to (0, 1).
+ - Start at cell (0, 0), which contains 'R', so move right to (0, 1).
 
-At cell (0, 1), the character is 'R', so move right to (0, 2).
+ - At cell (0, 1), the character is 'R', so move right to (0, 2).
 
-At cell (0, 2), the character is 'R', which indicates moving to (0, 3). However, (0, 3) is outside the grid, so this move is not made.
+ - At cell (0, 2), the character is 'R', which indicates moving to (0, 3). However, (0, 3) is outside the grid, so this move is not made.
 
-Therefore, the process ends at the last visited cell (0, 2), so the answer is [0, 2].
+ - Therefore, the process ends at the last visited cell (0, 2), so the answer is [0, 2].
 
 
 

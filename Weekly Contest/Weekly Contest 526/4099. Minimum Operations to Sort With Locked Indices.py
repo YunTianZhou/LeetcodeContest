@@ -6,15 +6,15 @@ You are given an integer array nums of length n, where nums is a permutation of 
 
 You are also given a binary array locked of length n and an integer k.
 
-locked[i] = 1 means index i is locked.
+ - locked[i] = 1 means index i is locked.
 
-locked[i] = 0 means index i is unlocked.
+ - locked[i] = 0 means index i is unlocked.
 
 You may perform the following operations in any order:
 
-Swap: Choose an index i such that both indices i and i + 1 are currently unlocked, and swap nums[i] and nums[i + 1].
+ - Swap: Choose an index i such that both indices i and i + 1 are currently unlocked, and swap nums[i] and nums[i + 1].
 
-Unlock: Choose an index i such that locked[i] = 1 and permanently unlock it by setting locked[i] = 0.
+ - Unlock: Choose an index i such that locked[i] = 1 and permanently unlock it by setting locked[i] = 0.
 
 You may perform any number of swap operations but at most k unlock operations.
 
@@ -30,9 +30,9 @@ Output: 2
 
 Explanation:
 
-Unlock index 1. The array locked becomes [0,0,0,1].
+ - Unlock index 1. The array locked becomes [0,0,0,1].
 
-Swap nums[0] and nums[1]. The array nums becomes [1,2,3,4].
+ - Swap nums[0] and nums[1]. The array nums becomes [1,2,3,4].
 
 The total number of operations is 1 + 1 = 2.
 
@@ -45,11 +45,11 @@ Output: 4
 
 Explanation:
 
-Unlock indices 0 and 2. All indices are now unlocked.
+ - Unlock indices 0 and 2. All indices are now unlocked.
 
-Swap indices 0 and 1. The array nums becomes [1,3,2].
+ - Swap indices 0 and 1. The array nums becomes [1,3,2].
 
-Swap indices 1 and 2. The array nums becomes [1,2,3].
+ - Swap indices 1 and 2. The array nums becomes [1,2,3].
 
 The total number of operations is 2 + 2 = 4.
 

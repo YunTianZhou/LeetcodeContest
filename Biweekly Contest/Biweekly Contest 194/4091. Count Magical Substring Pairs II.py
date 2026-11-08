@@ -6,8 +6,9 @@ You are given a string s of length n consisting of lowercase English letters.
 
 For every triplet of indices (i, j, k) satisfying 0 <= i <= j < k < n, define:
 
-s1 = s[i..j]
-s2 = s[j + 1..k]
+ - s1 = s[i..j]
+
+ - s2 = s[j + 1..k]
 
 A pair of substrings (s1, s2) is called magical if the number of distinct characters in s1 is equal to the number of distinct characters in s2.
 

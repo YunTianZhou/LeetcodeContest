@@ -32,11 +32,11 @@ Output: [2, 3, 5, 7]
 
 Explanation:
 
-The prime numbers less than or equal to n = 7 are 2, 3, 5, and 7.
+ - The prime numbers less than or equal to n = 7 are 2, 3, 5, and 7.
 
-The sum of all these primes is 2 + 3 + 5 + 7 = 17, which is less than or equal to s = 20.
+ - The sum of all these primes is 2 + 3 + 5 + 7 = 17, which is less than or equal to s = 20.
 
-Thus, the answer is [2, 3, 5, 7].
+ - Thus, the answer is [2, 3, 5, 7].
 
 
 Example 2:
@@ -47,13 +47,13 @@ Output: [5,13]
 
 Explanation:
 
-The prime numbers less than or equal to 15 are 2, 3, 5, 7, 11, and 13.
+ - The prime numbers less than or equal to 15 are 2, 3, 5, 7, 11, and 13.
 
-The subsets with sum 18 are [5, 13], [7, 11], [2, 3, 13], and [2, 5, 11]. Since this sum equals s, it is the maximum possible sum.
+ - The subsets with sum 18 are [5, 13], [7, 11], [2, 3, 13], and [2, 5, 11]. Since this sum equals s, it is the maximum possible sum.
 
-Among these subsets, [5, 13] and [7, 11] contain the fewest primes: two.
+ - Among these subsets, [5, 13] and [7, 11] contain the fewest primes: two.
 
-Between these two subsets, [5, 13] is lexicographically smaller because its first element, 5, is smaller than 7. Thus, the answer is [5, 13].
+ - Between these two subsets, [5, 13] is lexicographically smaller because its first element, 5, is smaller than 7. Thus, the answer is [5, 13].
 
 
 Example 3:
@@ -64,9 +64,9 @@ Output: []
 
 Explanation:
 
-The smallest prime number is 2, which is greater than s = 1.
+ - The smallest prime number is 2, which is greater than s = 1.
 
-Thus, no prime can be selected, so the answer is an empty array.
+ - Thus, no prime can be selected, so the answer is an empty array.
 
 
 

@@ -32,11 +32,11 @@ Output: 9
 
 Explanation:
 
-The peak values are nums[1] = 5, nums[3] = 4, and nums[5] = 3.
+ - The peak values are nums[1] = 5, nums[3] = 4, and nums[5] = 3.
 
-The valley values are nums[2] = 2 and nums[4] = 1.
+ - The valley values are nums[2] = 2 and nums[4] = 1.
 
-The difference between the sum of the peak values and the sum of the valley values is (5 + 4 + 3) - (2 + 1) = 9. Hence, the answer is 9.
+ - The difference between the sum of the peak values and the sum of the valley values is (5 + 4 + 3) - (2 + 1) = 9. Hence, the answer is 9.
 
 
 Example 2:
@@ -47,11 +47,11 @@ Output: 12
 
 Explanation:
 
-The peak values are nums[2] = -1 and nums[4] = 5.
+ - The peak values are nums[2] = -1 and nums[4] = 5.
 
-The valley values are nums[1] = -6 and nums[3] = -2.
+ - The valley values are nums[1] = -6 and nums[3] = -2.
 
-The difference between the sum of the peak values and the sum of the valley values is (-1 + 5) - (-6 + (-2)) = 12. Hence, the answer is 12.
+ - The difference between the sum of the peak values and the sum of the valley values is (-1 + 5) - (-6 + (-2)) = 12. Hence, the answer is 12.
 
 
 Example 3:
@@ -62,11 +62,11 @@ Output: -5
 
 Explanation:
 
-There are no peak values in the array.
+ - There are no peak values in the array.
 
-The valley values are nums[2] = 2 and nums[5] = 3.
+ - The valley values are nums[2] = 2 and nums[5] = 3.
 
-The difference between the sum of the peak values and the sum of the valley values is (0) - (2 + 3) = -5. Hence, the answer is -5.
+ - The difference between the sum of the peak values and the sum of the valley values is (0) - (2 + 3) = -5. Hence, the answer is -5.
 
 
 

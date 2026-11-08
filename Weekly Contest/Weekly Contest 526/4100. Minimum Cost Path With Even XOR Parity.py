@@ -57,9 +57,9 @@ Output: -1
 
 Explanation:
 
-Every path between two distinct nodes has an XOR value with an odd number of set bits.
+ - Every path between two distinct nodes has an XOR value with an odd number of set bits.
 
-Therefore, no Balanced-XOR path exists, so the answer is -1.
+ - Therefore, no Balanced-XOR path exists, so the answer is -1.
 
 
 

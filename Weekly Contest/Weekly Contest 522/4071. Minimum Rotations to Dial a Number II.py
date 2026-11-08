@@ -10,7 +10,7 @@ To dial each digit of s in order, rotate the pointer until it points to that dig
 
 Before dialing, you may perform the following operation at most once:
 
-Choose an index k such that 0 <= k < n and reverse the suffix s[k..n - 1].
+ - Choose an index k such that 0 <= k < n and reverse the suffix s[k..n - 1].
 
 Return the minimum total number of rotations needed to dial the string after optimally choosing whether to perform the operation and which suffix to reverse.
 

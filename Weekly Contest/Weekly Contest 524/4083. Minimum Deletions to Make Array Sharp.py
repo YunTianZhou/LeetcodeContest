@@ -22,9 +22,9 @@ Output: 3
 
 Explanation:
 
-The pairs at indices (0, 1), (2, 3), and (3, 4) each have an XOR of 0.
+ - The pairs at indices (0, 1), (2, 3), and (3, 4) each have an XOR of 0.
 
-Deleting one 1 and two 2s leaves [1, 2, 3], where 1 XOR 2 == 3 and 2 XOR 3 == 1 are both non-zero. Therefore, the answer is 3.
+ - Deleting one 1 and two 2s leaves [1, 2, 3], where 1 XOR 2 == 3 and 2 XOR 3 == 1 are both non-zero. Therefore, the answer is 3.
 
 
 Example 2:
@@ -35,9 +35,9 @@ Output: 1
 
 Explanation:
 
-The pair at indices (0, 1) has an XOR of 0.
+ - The pair at indices (0, 1) has an XOR of 0.
 
-Deleting either of these two 4s leaves [4, 9, 4], where 4 XOR 9 == 13 and 9 XOR 4 == 13 are both non-zero.
+ - Deleting either of these two 4s leaves [4, 9, 4], where 4 XOR 9 == 13 and 9 XOR 4 == 13 are both non-zero.
 
 
 

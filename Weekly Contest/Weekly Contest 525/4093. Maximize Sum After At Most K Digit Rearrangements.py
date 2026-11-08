@@ -18,9 +18,9 @@ Output: 366
 
 Explanation:
 
-We choose nums[0] = 123 and rearrange its digits to form 321.
+ - We choose nums[0] = 123 and rearrange its digits to form 321.
 
-The array becomes [321, 45]. Thus, the total sum is 321 + 45 = 366.
+ - The array becomes [321, 45]. Thus, the total sum is 321 + 45 = 366.
 
 
 Example 2:
@@ -31,11 +31,11 @@ Output: 341
 
 Explanation:
 
-We choose nums[0] = 102 and rearrange its digits to form 210.
+ - We choose nums[0] = 102 and rearrange its digits to form 210.
 
-We choose nums[2] = 14 and rearrange its digits to form 41.
+ - We choose nums[2] = 14 and rearrange its digits to form 41.
 
-The array becomes [210, 90, 41]. Thus, the total sum is 210 + 90 + 41 = 341.
+ - The array becomes [210, 90, 41]. Thus, the total sum is 210 + 90 + 41 = 341.
 
 
 

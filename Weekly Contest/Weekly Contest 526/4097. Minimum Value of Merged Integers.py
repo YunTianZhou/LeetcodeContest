@@ -20,11 +20,11 @@ Output: 2355
 
 Explanation:
 
-Merging nums[0] = 23 and nums[1] = 55 gives 2355.
+ - Merging nums[0] = 23 and nums[1] = 55 gives 2355.
 
-Merging nums[2] = 42 and nums[3] = 21 gives 4221.
+ - Merging nums[2] = 42 and nums[3] = 21 gives 4221.
 
-The minimum value among the merged numbers is min(2355, 4221) = 2355.
+ - The minimum value among the merged numbers is min(2355, 4221) = 2355.
 
 
 Example 2:
@@ -35,11 +35,11 @@ Output: 347
 
 Explanation:
 
-Merging nums[0] = 34 and nums[1] = 7 gives 347.
+ - Merging nums[0] = 34 and nums[1] = 7 gives 347.
 
-Merging nums[2] = 11 and nums[3] = 11 gives 1111.
+ - Merging nums[2] = 11 and nums[3] = 11 gives 1111.
 
-The minimum value among the merged numbers is min(347, 1111) = 347.
+ - The minimum value among the merged numbers is min(347, 1111) = 347.
 
 
 Example 3:
@@ -50,9 +50,9 @@ Output: 920
 
 Explanation:
 
-Merging nums[0] = 9 and nums[1] = 20 gives 920.
+ - Merging nums[0] = 9 and nums[1] = 20 gives 920.
 
-There is only one merged number, so the minimum value is 920.
+ - There is only one merged number, so the minimum value is 920.
 
 
 

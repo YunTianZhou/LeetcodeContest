@@ -26,11 +26,11 @@ Output: 6
 
 Explanation:
 
-The binary representation of a = 14 is "1110", so s1 = 3.
+ - The binary representation of a = 14 is "1110", so s1 = 3.
 
-The binary representation of b = 6 is "110", so s2 = 2.
+ - The binary representation of b = 6 is "110", so s2 = 2.
 
-Since s1 > s2, the score of a and b is s1 * s2 = 3 * 2 = 6.
+ - Since s1 > s2, the score of a and b is s1 * s2 = 3 * 2 = 6.
 
 
 Example 2:
@@ -41,11 +41,11 @@ Output: 2
 
 Explanation:
 
-The binary representation of a = 5 is "101", so s1 = 2.
+ - The binary representation of a = 5 is "101", so s1 = 2.
 
-The binary representation of b = 15 is "1111", so s2 = 4.
+ - The binary representation of b = 15 is "1111", so s2 = 4.
 
-Since s1 < s2, the score of a and b is s2 / s1 = 4 / 2 = 2.
+ - Since s1 < s2, the score of a and b is s2 / s1 = 4 / 2 = 2.
 
 
 Example 3:
@@ -56,11 +56,11 @@ Output: 4
 
 Explanation:
 
-The binary representation of a = 10 is "1010", so s1 = 2.
+ - The binary representation of a = 10 is "1010", so s1 = 2.
 
-The binary representation of b = 12 is "1100", so s2 = 2.
+ - The binary representation of b = 12 is "1100", so s2 = 2.
 
-Since s1 == s2, the score of a and b is s1 * s2 = 2 * 2 = 4.
+ - Since s1 == s2, the score of a and b is s1 * s2 = 2 * 2 = 4.
 
 
 
