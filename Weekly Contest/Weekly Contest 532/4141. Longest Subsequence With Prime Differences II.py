@@ -1,0 +1,90 @@
+"""
+4141. Longest Subsequence With Prime Differences II - Medium
+
+
+You are given an integer array nums.
+
+A subsequence of nums is called good if the absolute difference between every pair of adjacent elements in the subsequence is a prime number.
+
+In other words, if a subsequence is [nums[i1], nums[i2], ..., nums[ik]], where i1 < i2 < ... < ik, then abs(nums[ij] - nums[ij-1]) must be prime for every 2 <= j <= k.
+
+A subsequence consisting of a single element is always considered good.
+
+Return the length of the longest good subsequence of nums.
+
+Notes:
+
+ - A subsequence is an array that can be derived from another array by deleting some or no elements without changing the order of the remaining elements.
+
+ - A prime number is a natural number greater than 1 with only two factors, 1 and itself.
+
+ - Here, abs(x - y) represents the absolute difference between x and y.
+
+
+
+Example 1:
+
+Input: nums = [1,4,6,10]
+
+Output: 3
+
+Explanation:
+
+ - One of the longest good subsequences of nums is [1, 4, 6].
+
+ - The absolute differences between adjacent elements are abs(4 - 1) = 3 and abs(6 - 4) = 2. Both 3 and 2 are prime numbers.
+
+ - Thus, the answer is 3.
+
+
+Example 2:
+
+Input: nums = [1,4,10,9,6]
+
+Output: 4
+
+Explanation:
+
+ - One of the longest good subsequences of nums is [1, 4, 9, 6].
+
+ - The absolute differences between adjacent elements are abs(4 - 1) = 3, abs(9 - 4) = 5 and abs(6 - 9) = 3. All of them are prime numbers.
+
+ - Thus, the answer is 4.
+
+
+
+Constraints:
+
+2 <= nums.length <= 1000
+1 <= nums[i] <= 10^7
+"""
+
+
+m = 10 ** 7
+
+is_prime = [True] * (m + 1)
+is_prime[0] = is_prime[1] = False
+for i in range(2, int(m ** 0.5) + 1):
+    if is_prime[i]:
+        for j in range(i * i, m + 1, i):
+            is_prime[j] = False
+
+
+class Solution:
+    def longestGoodSubsequence(self, nums: list[int]) -> int:
+        dp = [1] * len(nums)
+        for i, x in enumerate(nums):
+            for j in range(i):
+                if is_prime[abs(x - nums[j])]:
+                    dp[i] = max(dp[i], dp[j] + 1)
+        return max(dp)
+
+
+if __name__ == "__main__":
+    sol = Solution()
+
+    # Example 1
+    print(sol.longestGoodSubsequence([1, 4, 6, 10]))  # 3
+
+    # Example 2
+    print(sol.longestGoodSubsequence([1, 4, 10, 9, 6]))  # 4
